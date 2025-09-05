@@ -1,0 +1,20 @@
+{
+  "wins": {
+    "white": 0,
+    "black": 0,
+    "green": 1
+  },
+  "games": [
+    {
+      "timestamp": "2025-09-05T19:24:52.455579Z",
+      "winner": "green",
+      "board": "circular",
+      "mode": "pvai",
+      "moves": 0,
+      "duration_sec": 65.17,
+      "players": [
+        "green"
+      ]
+    }
+  ]
+}
